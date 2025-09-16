@@ -375,7 +375,7 @@ class Migration(migrations.Migration):
                     "identifier",
                     models.CharField(
                         blank=True,
-                        max_length=5,
+                        max_length=10,
                         null=True,
                         verbose_name="Project Identifier",
                     ),

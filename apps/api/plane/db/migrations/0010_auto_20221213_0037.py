@@ -24,7 +24,7 @@ class Migration(migrations.Migration):
             model_name="project",
             name="identifier",
             field=models.CharField(
-                max_length=5, verbose_name="Project Identifier"
+                max_length=10, verbose_name="Project Identifier"
             ),
         ),
         migrations.AlterUniqueTogether(
